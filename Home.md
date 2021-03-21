@@ -1,1 +1,1 @@
-Welcome to the opros_js wiki!
+Добро пожаловать в разработку opros_js приложения!
